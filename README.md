@@ -1,11 +1,11 @@
 # Niccolò Fantini — Engineering Portfolio 2026
 
-Selected works 2022–2026. MSc Mechanical Engineering, Politecnico di Milano.
+Selected works 2022–2026. R&D Mechanical Engineer at Boffetti S.p.A. · MSc Mechanical Engineering, Politecnico di Milano.
 
 **Live site:** https://fanto00.github.io
 
 - `index.html` — web version, 22 pages in reading order, responsive
-- `portfolio-niccolo-fantini.pdf` — print version, A4, 22 pages
+- `portfolioniccolofantini.pdf` — print version, A4, 21 pages
 - `assets/` — images (WebP) and fonts (WOFF2), all self-hosted
 
 ## Projects
